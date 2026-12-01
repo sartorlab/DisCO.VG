@@ -1,7 +1,7 @@
 Package: DisCO.VG
 Title: DisCO-VG links disease-associated variants to their target genes
     with cell-type/tissue specificity
-Version: 0.0.0.9700
+Version: 0.0.1
 Authors@R: 
     person("Elysia", "Chou", , "elysian@umich.edu", role = c("aut", "cre"),
            comment = c(ORCID = "0000-0002-1007-4455"))
